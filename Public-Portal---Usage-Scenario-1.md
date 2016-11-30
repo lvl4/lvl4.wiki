@@ -12,7 +12,7 @@ Right now, if you want to learn more about aviation, you can visit the governmen
 
 With portals, all that information is in the one place, or at least no more than one link away. Data portability is easy, and changes quickly cascade through the system. For the right users, lvl4 portals easily clear the hurdle that a startup must be at least 10x better than the thing its trying to replace. The only miracle it needs is user engagement¹.
 
-Portals can also have subportals, and sub-sub-portals. They might not be called that, strictly speaking, but Australian Aviation will have its own portal, complete with links to [CASA AIP](https://www.airservicesaustralia.com/aip/aip.asp) for government rules in pdf form (or copied into the portal's document storage, but CASA might not like that), wikis on navigating the Qantas recruitment system, and forum discussions complaining about how long it takes to get an aviation medical. The main challenge is getting everybody off pprune.org and onto lvl4.org
+Portals can also have subportals, and sub-sub-portals. They might not be called that, strictly speaking, but Australian Aviation will have its own portal, complete with links to [CASA AIP](https://www.airservicesaustralia.com/aip/aip.asp) for government rules in pdf form (or copied into the portal's document storage, but CASA might not like that), wikis on navigating the Qantas recruitment system, and forum discussions complaining about how long it takes to get an aviation medical. The main challenge is getting everybody off [pprune.org](http://www.pprune.org/australia-new-zealand-pacific-90/) and onto lvl4.org
 
 And that's the challenge. Similar to starting a subreddit, anybody can do it, but pulling the users is hard.
 
