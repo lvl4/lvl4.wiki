@@ -2,7 +2,7 @@ The idea for lvl4.org came from a concept for a data management and learning too
 
 This plan was soon deemed unworkable because of data portability. What do we mean by that? Put simply, there's hundreds of thousands of pages of data already available in the aviation space alone. The vast majority of this data is stored in pdf form, and is maintained at great expense by aircraft manufacturers, government agencies, and big data management companies such as Jeppesen. And that's just one industry.
 
-Yeah, maybe a miracle would come along, and everybody would agree to move all their data to a small company with a wonky platform. Maybe the Cubs would win the World Series or the Leafs would win the Stanley Cup (one of those things happened!). But until then, it needs to be easy for people to get their data on and off the system, using formats that they're already invested in.
+Yeah, maybe a miracle would come along, and everybody would agree to move all their data to a small company with a new platform. Maybe the Cubs would win the World Series or the Leafs would win the Stanley Cup (one of those things happened!). But until then, it needs to be easy for people to get their data on and off the system, using formats that they're already invested in.
 
 The solution was to create subject matter portals, where all the data on a specific subject could be housed in the one spot. In another page we look at how portals can work for [private](https://github.com/lvl4/lvl4/wiki/Corporate-Portals---Usage-Scenario-1) organizations, but what about public portals that aren't owned by a specific organization?
 
