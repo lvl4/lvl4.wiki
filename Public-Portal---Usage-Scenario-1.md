@@ -16,7 +16,7 @@ Portals can also have subportals, and sub-sub-portals. They might not be called 
 
 Similar to subreddits, the only limit is on whether you can get people to use your subject-matter portal.
 
-
+__________
 
 Footnote 1: “Here’s some startup pedagogy for you: When confronted with any startup idea, ask yourself one simple question: How many miracles have to happen for this to succeed?" 
 ― Antonio Garcia Martinez, Chaos Monkeys: Obscene Fortune and Random Failure in Silicon Valley
