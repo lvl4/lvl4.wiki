@@ -6,8 +6,16 @@ Yeah, maybe a miracle would come along, and everybody would agree to move all th
 
 The solution was to create subject matter portals, where all the data on a specific subject could be housed in the one spot. In another page we look at how portals can work for [private](https://github.com/lvl4/lvl4/wiki/Corporate-Portals---Usage-Scenario-1) organizations, but what about public portals that aren't owned by a specific organization?
 
-Lets take the example of an aviation portal. A lvl4 portal can be thought of as a combination of dropbox, for pdf storage, wikipedia, for extra stuff that isn't in the pdfs, a subreddit, for discussion, and flashcards, for revising the content. Right now, if you want to learn more about aviation, you can visit the government regulatory websites such as the FAA or CASA for pdfs on rules, Wikipedia's [aviation portal](https://en.wikipedia.org/wiki/Portal:Aviation) for Wikis, reddit.com/r/aviation for discussion and flashcards? Well, you'll probably just have to make your own and somehow keep them up to date.
+Lets take the example of an aviation portal. A lvl4 portal can be thought of as a combination of dropbox, for pdf storage, wikipedia, for extra stuff that isn't in the pdfs, a subreddit, for discussion, and flashcards, for revising the content. 
+
+Right now, if you want to learn more about aviation, you can visit the government regulatory websites such as the FAA for pdfs full of rules, Wikipedia's [aviation portal](https://en.wikipedia.org/wiki/Portal:Aviation) for Wikis, reddit.com/r/aviation for discussion and flashcards? Well, you'll probably just have to make your own and somehow keep them up to date.
+
+With portals, all that information is in the one place, or at least no more than one link away. Data portability is easy, and changes quickly cascade through the system. Once the system is up and running, it easily clears the hurdle that a startup must be at least 10x better than the thing its trying to replace. The only miracle it needs is user engagement¹.
 
 Portals can also have subportals, and sub-sub-portals. They might not be called that, strictly speaking, but Australian Aviation could have its own portal, complete with links to [CASA AIP](https://www.airservicesaustralia.com/aip/aip.asp) for government rules in pdf form (or copied into the portal's document storage, but CASA might not like that), wikis on navigating the Qantas recruitment system, and forum discussions complaining about how long it takes to get an aviation medical.
 
 Similar to subreddits, the only limit is on whether you can get people to use your subject-matter portal.
+
+
+Footnote 1: “Here’s some startup pedagogy for you: When confronted with any startup idea, ask yourself one simple question: How many miracles have to happen for this to succeed?" He goes on to add that "the classic sign of a shitty startup idea is that it requires at least two (or more!) miracles to succeed. This is what was wrong with ours. We had a Bible's worth of miracles to perform."
+― Antonio Garcia Martinez, Chaos Monkeys: Obscene Fortune and Random Failure in Silicon Valley
